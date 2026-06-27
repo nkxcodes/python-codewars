@@ -13,7 +13,7 @@ This repository contains my solutions to Codewars challenges.
 
 | Rank | Solved |
 |------|-------:|
-| 8 kyu | 0 |
+| 8 kyu | 1 |
 | 7 kyu | 0 |
 | 6 kyu | 0 |
 | 5 kyu | 0 |
